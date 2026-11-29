@@ -12,8 +12,8 @@
 ## 🛠 Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,fastapi,postgres,docker,linux&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,postgres,docker,linux&amp;theme=light" alt="Python, PyTorch, FastAPI, PostgreSQL, Docker, Linux" width="300">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Cfastapi%2Cpostgres%2Cdocker%2Clinux&amp;theme=dark">
+  <img src="https://skillicons.dev/icons?i=py%2Cpytorch%2Cfastapi%2Cpostgres%2Cdocker%2Clinux&amp;theme=light" alt="Python, PyTorch, FastAPI, PostgreSQL, Docker, Linux" width="300">
 </picture>
 
 ## 🚀 Projects
@@ -27,8 +27,8 @@
 
 <a href="https://github.com/thuygom?tab=repositories">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=thuygom&amp;hide_rank=true&amp;hide_title=true&amp;hide=stars,issues,contribs&amp;show_icons=true&amp;line_height=24&amp;card_width=310&amp;theme=github_dark&amp;hide_border=true">
-    <img src="https://github-readme-stats.vercel.app/api?username=thuygom&amp;hide_rank=true&amp;hide_title=true&amp;hide=stars,issues,contribs&amp;show_icons=true&amp;line_height=24&amp;card_width=310&amp;hide_border=true" alt="thuygom의 최근 1년 커밋 수와 누적 pull request 수" width="310">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=thuygom&amp;hide_rank=true&amp;hide_title=true&amp;hide=stars%2Cissues%2Ccontribs&amp;show_icons=true&amp;line_height=24&amp;card_width=310&amp;theme=github_dark&amp;hide_border=true">
+    <img src="https://github-readme-stats.vercel.app/api?username=thuygom&amp;hide_rank=true&amp;hide_title=true&amp;hide=stars%2Cissues%2Ccontribs&amp;show_icons=true&amp;line_height=24&amp;card_width=310&amp;hide_border=true" alt="thuygom의 최근 1년 커밋 수와 누적 pull request 수" width="310">
   </picture>
 </a>
 
