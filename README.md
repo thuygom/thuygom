@@ -9,19 +9,29 @@ I build speech and document tools at ISPark and publish model experiments as **b
 
 [Hugging Face](https://huggingface.co/bandlagom) · [LinkedIn](https://www.linkedin.com/in/jeonghun-kim-a68676395/) · [Portfolio](https://portfolio.jhkim3ispark.work)
 
+**TieMing**, the product I work on, turns Korean meeting recordings into speaker-attributed transcripts and business cards into contacts. [Try the demo](https://portfolio-tieming.jhkim3ispark.work)
+
 ## 🚀 On my workbench
 
-- **TieMing** turns Korean meeting recordings into speaker-attributed transcripts and business cards into contacts. [Try the demo](https://portfolio-tieming.jhkim3ispark.work)
-- **DuCK** reopens a clinical prediction when the same finding supports two readings. [Run the kidney example](https://github.com/thuygom/DuCK#try-the-kidney-example)
 - **Paper Studio MCP** lets a writer and an agent edit the same LaTeX paper with revision checks. [Compile a paper](https://github.com/thuygom/paper-studio-mcp#start-with-docker)
-- **CLM-8B verdict head** distills a teacher model's choice probabilities into a small head on a frozen encoder. [Weights](https://huggingface.co/bandlagom/clm8b-treet-kd-verdict-demo) · [Dataset](https://huggingface.co/datasets/bandlagom/treet-kd-choice-demo)
+- **DuCK** reopens a clinical prediction when the same finding supports two readings. [Run the kidney example](https://github.com/thuygom/DuCK#try-the-kidney-example)
+- **Applied Opt** measures whether a change to an AI pipeline helps the person waiting, with output checks and per-case latency. [Run the demo](https://github.com/thuygom/applied-opt#start-locally)
+- **Overlay AI Data Gateway** checks document permissions again just before an answer goes out. [Explore the gateway](https://github.com/thuygom/overlay-ai-gateway)
+
+## 🐻 Gom series
+
+*Gom* is Korean for bear. A bear forages, then digests, and the first two tools research a company the same way. They are built to run **under data governance**, because careless collection gets a company IP blocked and its accounts suspended.
+
+- **forage** finds public evidence about a company through official search APIs, then collects pages with robots checks, per-host delays and a rest for any host that refuses, all on by default. [Read the risks first](https://github.com/thuygom/forage#위험과-책임-있는-사용) · [Claude skill](https://github.com/thuygom/forage/tree/main/skills/forage)
+- **digest** turns that evidence into a quarterly company report in which every claim carries a quotation checked against its source. [Quick start](https://github.com/thuygom/digest#quick-start) · [Claude skill](https://github.com/thuygom/digest/tree/main/skills/digest)
+- **GomAutoOntology** runs NVIDIA Auto Ontology on a small synthetic PostgreSQL schema and reads the stored model back. [Reproduce the run](https://github.com/thuygom/GomAutoOntology#직접-실행-재현)
 
 `Python` · `PyTorch` · `FastAPI` · `PostgreSQL` · `Docker` · `Linux`
 
 **GitHub contributions** · [Past 12 months](https://github.com/thuygom?tab=overview#js-contribution-activity-description) · [2026 calendar year](https://github.com/thuygom?tab=overview&from=2026-01-01&to=2026-12-31#js-contribution-activity-description)
 
 <details>
-<summary><b>🔎 Engineering notes</b> · TieMing, DuCK, Paper Studio, Overlay and Applied Opt</summary>
+<summary><b>🔎 Engineering notes</b> · TieMing, DuCK, Paper Studio, Overlay, Applied Opt, Forage and Digest</summary>
 
 ### TieMing · Speech and documents at work
 
@@ -42,6 +52,12 @@ A document can be accessible when a search runs and restricted by the time the a
 ### Applied Opt · Measuring changes to AI pipelines
 
 Would moving two calls into parallel actually help the person waiting for the result? Applied Opt compares baseline and candidate runs, then checks output assertions and per-case latency. Its local demo uses synthetic delays so you can inspect the traces and quality checks without paying for model calls. [Run the demo](https://github.com/thuygom/applied-opt#start-locally)
+
+### Forage and Digest · Company research under data governance
+
+[last30days](https://github.com/mvanhorn/last30days-skill) is an excellent skill for researching a topic across communities, and it showed me how well research fits an agent skill. Forage and Digest are my B2B take on that idea. The setting changes the problem. On a company network, careless collection gets the company IP blocked and the accounts used for it suspended, and everyone who shares them pays.
+
+Forage keeps request rate, block signals and usage records under the code's control. It checks robots.txt by default, spaces requests per host, and rests a host after repeated refusals. Digest then writes a quarterly company report in which each claim carries a quotation checked against the stored source, and it withholds a report that fails its checks. Some paths in both projects leave those defaults, such as stealth browser engines and collection with robots checks off. Each README lists them with the risk, and each project ships a Claude skill that keeps an agent inside the defaults. [Forage](https://github.com/thuygom/forage) · [Digest](https://github.com/thuygom/digest)
 
 </details>
 
