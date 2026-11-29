@@ -17,6 +17,7 @@ I build speech and document tools at ISPark and publish model experiments as **b
 - **DuCK** reopens a clinical prediction when the same finding supports two readings. [Run the kidney example](https://github.com/thuygom/DuCK#try-the-kidney-example)
 - **Applied Opt** measures whether a change to an AI pipeline helps the person waiting, with output checks and per-case latency. [Run the demo](https://github.com/thuygom/applied-opt#start-locally)
 - **Overlay AI Data Gateway** checks document permissions again just before an answer goes out. [Explore the gateway](https://github.com/thuygom/overlay-ai-gateway)
+- **Sephirot** maps the way to a goal as two mirrored knowledge graphs, one for what must become true and one for how each part fails. It is the thought DuCK grew out of. [Build the example](https://github.com/thuygom/Sephirot#build-the-example) · [The mirror at work](https://github.com/thuygom/Sephirot#the-mirror-at-work-duck)
 
 ## 🐻 Gom series
 
