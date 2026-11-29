@@ -4,10 +4,13 @@
 [![LinkedIn · Jeonghun Kim](https://img.shields.io/badge/LinkedIn-Jeonghun_Kim-0A66C2?style=flat-square)](https://www.linkedin.com/in/jeonghun-kim-a68676395/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Jeonghun_Kim-36404A?style=flat-square)](https://portfolio.jhkim3ispark.work)
 
-김정훈입니다. 음성과 문서를 다루는 모델을 평가하고, 그 모델을 호출하는 API를 만들어 GPU에 배포합니다.
+I'm Jeonghun Kim. I build speech and document tools at ISPark, from choosing models for Korean meeting audio to writing the inference APIs that run them on GPUs. Here you'll also find tools I use to work with agents, from editing a LaTeX paper to timing two versions of an AI pipeline.
 
-- 🎙️ **지금 만드는 것** · 이즈파크의 AI 관계 비서 타이밍에서 명함을 연락처로 읽고, 한국어 회의 녹음을 화자별로 정리하고, 고객 데이터를 자연어로 조회하는 기능을 개발합니다. [개발 노트](https://github.com/thuygom/thuygom/blob/main/TieMing.md) · [데모](https://portfolio-tieming.jhkim3ispark.work)
-- 🧪 **Hugging Face에 올린 실험** · Qwen3-8B는 고정하고 작은 판정 헤드에 Jev의 선택 확률을 증류했습니다. 학습한 헤드와 실험에 쓴 선택형 데이터셋을 함께 공개했습니다. [모델 헤드](https://huggingface.co/bandlagom/clm8b-treet-kd-verdict-demo) · [데이터셋](https://huggingface.co/datasets/bandlagom/treet-kd-choice-demo)
+## 🎙️ What I'm building at work
+
+On **TieMing**, I work on three ways to get information into and out of a customer record. Business-card OCR turns a photo into contact details. Speech recognition and speaker diarization turn a Korean meeting recording into a transcript that shows who said what. Natural-language queries let someone ask about a customer before the next call. [Try the demo](https://portfolio-tieming.jhkim3ispark.work) · [Development notes and product screens (Korean)](https://github.com/thuygom/thuygom/blob/main/TieMing.md)
+
+![A business card in a scanning frame, a microphone beside a waveform, and a table of data represent the three parts of my work on TieMing.](assets/profile/research-desk.webp)
 
 ## 🛠 Stack
 
@@ -16,11 +19,42 @@
   <img src="https://skillicons.dev/icons?i=py%2Cpytorch%2Cfastapi%2Cpostgres%2Cdocker%2Clinux&amp;theme=light" alt="Python, PyTorch, FastAPI, PostgreSQL, Docker, Linux" width="300">
 </picture>
 
+Most of my model experiments are in Python and PyTorch. On the service side, I work with FastAPI, PostgreSQL, and Docker on Linux. For an example that crosses that boundary, follow a search from the API handler into the retrieval code. [Gateway source](https://github.com/thuygom/overlay-ai-gateway/tree/main/Agentar/src/gateway)
+
 ## 🚀 Projects
 
-- **[DuCK](https://github.com/thuygom/DuCK)** · 하나의 임상 소견을 두 가지로 해석할 수 있을 때, 기존 모델의 예측을 다시 검토하는 연구 코드입니다. 환자 데이터 없이 신장 기능 예제의 두 해석을 따라갈 수 있습니다.
-- **[Paper Studio MCP](https://github.com/thuygom/paper-studio-mcp)** · 브라우저에서 LaTeX 원고를 쓰고 PDF로 컴파일하는 도구입니다. MCP 클라이언트도 같은 원고를 편집하고, 수정 직전에 버전을 확인합니다.
-- **[Overlay AI Data Gateway](https://github.com/thuygom/overlay-ai-gateway)** · 같은 질문에도 사용자마다 볼 수 있는 자료가 다른 상황을 다룹니다. PostgreSQL의 행 수준 보안으로 검색 범위를 정하고, 답변을 보내기 전에 인용 문서의 권한을 한 번 더 확인합니다.
+### DuCK · Selective review of clinical predictions
+
+A high creatinine reading can fit both acute kidney failure and a patient's chronic baseline. DuCK encodes that conflict in rules, retrieves earlier measurements, and gives a reviewer the evidence to keep or revise the original prediction. The kidney example lets you inspect both interpretations with Python's standard library and no patient data. [Run the example](https://github.com/thuygom/DuCK#try-the-kidney-example)
+
+### Paper Studio MCP · A LaTeX workspace for a writer and an agent
+
+I can edit a paragraph in the browser while an MCP client works on the same paper. Each edit carries the file revision the editor last read. If my paragraph has changed in the meantime, the agent gets a conflict and can reread it. The resulting PDF is tied to the source snapshot used for that build. [Start the workspace](https://github.com/thuygom/paper-studio-mcp#start-with-docker) · [MCP editing tools](https://github.com/thuygom/paper-studio-mcp/blob/main/docs/mcp.md)
+
+### Overlay AI Data Gateway · Permission-aware retrieval
+
+A document can be accessible when a search runs and restricted by the time the answer is ready. The gateway queries PostgreSQL under the requesting user's permissions, then checks the cited document chunks again before returning the answer. The offline tests let you explore that behavior without a model server. [Explore the gateway](https://github.com/thuygom/overlay-ai-gateway)
+
+### Applied Opt · Measuring changes to AI pipelines
+
+Would moving two calls into parallel actually help the person waiting for the result? Applied Opt compares baseline and candidate runs, then checks output assertions and per-case latency. Its local demo uses synthetic delays so you can inspect the traces and quality checks without paying for model calls. [Run the demo](https://github.com/thuygom/applied-opt#start-locally)
+
+## 🤗 A model you can inspect
+
+For one distillation experiment, I kept a Qwen3-8B encoder frozen and trained a small projection head on the choice probabilities produced by Jev. The published weights are the head itself. I trained it on 1,889 verdict questions. On held-out cases, it picked the teacher's top choice 76.05% of the time. The companion dataset contains 56 cases derived from the public MIMIC-IV Demo, with each case assigned entirely to one split. It includes the teacher's choice distributions so you can inspect what the head learned from. [Verdict head](https://huggingface.co/bandlagom/clm8b-treet-kd-verdict-demo) · [Choice dataset](https://huggingface.co/datasets/bandlagom/treet-kd-choice-demo)
+
+## ⌨️ Try Solo-API locally
+
+Solo-API exposes a business operation through a registered SQL statement. With Python 3.11+, you can inspect the tool catalog and read a demo account's task list from a local SQLite database in a fresh checkout.
+
+```sh
+git clone --depth 1 https://github.com/thuygom/Solo-API.git
+cd Solo-API/reference
+python3 -m solo.demo catalog mcp
+python3 -m solo.demo call task_list '{}' --account acct-a
+```
+
+On a fresh database, the task list is empty. To see how the account and statement are chosen, start with the [reference implementation](https://github.com/thuygom/Solo-API/blob/main/reference/solo/demo.py).
 
 <details>
 <summary>📊 GitHub activity</summary>
@@ -28,10 +62,10 @@
 <a href="https://github.com/thuygom?tab=repositories">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=thuygom&amp;hide_rank=true&amp;hide_title=true&amp;hide=stars%2Cissues%2Ccontribs&amp;show_icons=true&amp;line_height=24&amp;card_width=310&amp;theme=github_dark&amp;hide_border=true">
-    <img src="https://github-readme-stats.vercel.app/api?username=thuygom&amp;hide_rank=true&amp;hide_title=true&amp;hide=stars%2Cissues%2Ccontribs&amp;show_icons=true&amp;line_height=24&amp;card_width=310&amp;hide_border=true" alt="thuygom의 최근 1년 커밋 수와 누적 pull request 수" width="310">
+    <img src="https://github-readme-stats.vercel.app/api?username=thuygom&amp;hide_rank=true&amp;hide_title=true&amp;hide=stars%2Cissues%2Ccontribs&amp;show_icons=true&amp;line_height=24&amp;card_width=310&amp;hide_border=true" alt="GitHub commits over the past year and total pull requests by thuygom" width="310">
   </picture>
 </a>
 
-[전체 저장소 보기](https://github.com/thuygom?tab=repositories)
+[Browse all my repositories](https://github.com/thuygom?tab=repositories)
 
 </details>
