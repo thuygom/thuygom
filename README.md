@@ -24,7 +24,7 @@ I build speech and document tools at ISPark and publish model experiments as **b
 
 - **forage** finds public evidence about a company through official search APIs, then collects pages with robots checks, per-host delays and a rest for any host that refuses, all on by default. [Read the risks first](https://github.com/thuygom/forage#위험과-책임-있는-사용) · [Claude skill](https://github.com/thuygom/forage/tree/main/skills/forage)
 - **digest** turns that evidence into a quarterly company report in which every claim carries a quotation checked against its source. [Quick start](https://github.com/thuygom/digest#quick-start) · [Claude skill](https://github.com/thuygom/digest/tree/main/skills/digest)
-- **GomAutoOntology** runs NVIDIA Auto Ontology on a small synthetic PostgreSQL schema and reads the stored model back. [Reproduce the run](https://github.com/thuygom/GomAutoOntology#직접-실행-재현)
+- **GomAutoOntology** runs NVIDIA Auto Ontology on a small synthetic PostgreSQL schema and reads the stored model back. It also carries session-context, my skill for tracing what an agent session did from its own logs. [Reproduce the run](https://github.com/thuygom/GomAutoOntology#직접-실행-재현) · [Claude skill](https://github.com/thuygom/GomAutoOntology/tree/main/skills/session-context)
 
 `Python` · `PyTorch` · `FastAPI` · `PostgreSQL` · `Docker` · `Linux`
 
