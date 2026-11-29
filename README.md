@@ -4,9 +4,9 @@
 
 **AI Researcher · ㈜이즈파크 R&D Center**
 
-이즈파크 R&D Center에서 AI 관계 비서 타이밍(TieMing)을 개발합니다. 명함 OCR, 한국어 음성 처리, 자연어 데이터 조회를 담당합니다. 모델을 평가하고 추론 API를 구현해 GPU 환경에 배포합니다.
+타이밍(TieMing)은 지난 미팅에서 어떤 이야기를 나눴고 다음에 무엇을 챙겨야 하는지 고객별로 정리하는 서비스입니다. 저는 명함을 연락처로 옮기는 OCR, 한국어 회의 녹음에서 발언자를 구분하는 음성 처리, 자연어로 고객 데이터를 조회하는 기능을 개발합니다. 모델을 평가하고 추론 API를 구현해 GPU 환경에 배포하는 일까지 맡고 있습니다.
 
-[Portfolio](https://portfolio.jhkim3ispark.work) · [TieMing Demo](https://portfolio-tieming.jhkim3ispark.work)
+[작업 포트폴리오](https://portfolio.jhkim3ispark.work) · [타이밍 데모](https://portfolio-tieming.jhkim3ispark.work)
 
 <br clear="right">
 
@@ -29,11 +29,15 @@
 
 [공식 서비스 소개](https://tieming.ispark.kr/) · [타이밍 웹으로 열기](https://tieming.ai/app1/home) · [기능과 화면 보기](./TieMing.md)
 
-## Work
+## 제가 맡은 개발
+
+![명함을 읽는 스캔 프레임, 음성 파형과 마이크, 데이터 표를 나란히 놓아 OCR·회의 음성 처리·자연어 조회 작업을 나타낸 그림](assets/profile/research-desk.webp)
 
 - **[TieMing](./TieMing.md)** — 명함 OCR, 회의 음성 처리, 고객 데이터 자연어 조회 개발
 - **GomOCR** — 4.77B VLM QLoRA 학습·평가·GPU 데모
 - **Enterprise Text-to-SQL** — schema grounding 구현·특허 출원 및 심사청구
+
+공개 코드에서는 임상 예측에서 해석이 엇갈릴 때 검토하는 절차와, 업무 데이터 조회에서 사용자 권한을 확인하는 과정을 살펴볼 수 있습니다. [DuCK](https://github.com/thuygom/DuCK) · [Overlay AI Data Gateway](https://github.com/thuygom/overlay-ai-gateway)
 
 ## Publications
 
