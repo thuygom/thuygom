@@ -1,27 +1,40 @@
 # Hi, I'm thuygom 👋
 
+I'm Jeonghun Kim. I build speech and document tools at ISPark and publish model experiments as **bandlagom**.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/thuygom/thuygom/main/assets/profile/workbench-still.svg">
+  <img src="assets/profile/workbench.svg" alt="My workbench at TieMing. Korean speech to speaker turns, business cards to contacts, and natural-language questions to SQL." width="800">
+</picture>
+
 [![Hugging Face · bandlagom](https://img.shields.io/badge/Hugging_Face-bandlagom-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/bandlagom)
 [![LinkedIn · Jeonghun Kim](https://img.shields.io/badge/LinkedIn-Jeonghun_Kim-0A66C2?style=flat-square)](https://www.linkedin.com/in/jeonghun-kim-a68676395/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Jeonghun_Kim-36404A?style=flat-square)](https://portfolio.jhkim3ispark.work)
 
-I'm Jeonghun Kim. I build speech and document tools at ISPark, from choosing models for Korean meeting audio to writing the inference APIs that run them on GPUs. Here you'll also find tools I use to work with agents, from editing a LaTeX paper to timing two versions of an AI pipeline.
+## 🚀 On my workbench
 
-## 🎙️ What I'm building at work
-
-On **TieMing**, I work on three ways to get information into and out of a customer record. Business-card OCR turns a photo into contact details. Speech recognition and speaker diarization turn a Korean meeting recording into a transcript that shows who said what. Natural-language queries let someone ask about a customer before the next call. [Try the demo](https://portfolio-tieming.jhkim3ispark.work) · [Development notes and product screens (Korean)](https://github.com/thuygom/thuygom/blob/main/TieMing.md)
-
-![A business card in a scanning frame, a microphone beside a waveform, and a table of data represent the three parts of my work on TieMing.](assets/profile/research-desk.webp)
-
-## 🛠 Stack
+- **TieMing** turns Korean meeting recordings into speaker-attributed transcripts and business cards into contacts. [Try the demo](https://portfolio-tieming.jhkim3ispark.work)
+- **DuCK** reopens a clinical prediction when the same finding supports two readings. [Run the kidney example](https://github.com/thuygom/DuCK#try-the-kidney-example)
+- **Paper Studio MCP** lets a writer and an agent edit the same LaTeX paper with revision checks. [Compile a paper](https://github.com/thuygom/paper-studio-mcp#start-with-docker)
+- **CLM-8B verdict head** distills a teacher model's choice probabilities into a small head on a frozen encoder. [Weights](https://huggingface.co/bandlagom/clm8b-treet-kd-verdict-demo) · [Dataset](https://huggingface.co/datasets/bandlagom/treet-kd-choice-demo)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Cfastapi%2Cpostgres%2Cdocker%2Clinux&amp;theme=dark">
   <img src="https://skillicons.dev/icons?i=py%2Cpytorch%2Cfastapi%2Cpostgres%2Cdocker%2Clinux&amp;theme=light" alt="Python, PyTorch, FastAPI, PostgreSQL, Docker, Linux" width="300">
 </picture>
 
-Most of my model experiments are in Python and PyTorch. On the service side, I work with FastAPI, PostgreSQL, and Docker on Linux. For an example that crosses that boundary, follow a search from the API handler into the retrieval code. [Gateway source](https://github.com/thuygom/overlay-ai-gateway/tree/main/Agentar/src/gateway)
+## 📊 2026 on GitHub
 
-## 🚀 Projects
+[![Public commits indexed by GitHub in 2026](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%253Athuygom%2Bis%253Apublic%2Bauthor-date%253A2026-01-01..2026-12-31%26per_page%3D1&query=%24.total_count&label=Public+commits&style=flat-square&color=197b72)](https://github.com/search?q=author%3Athuygom+is%3Apublic+author-date%3A2026-01-01..2026-12-31&type=commits)
+[![Public pull requests opened in 2026](https://img.shields.io/github/issues-search?query=author%3Athuygom+is%3Apr+is%3Apublic+created%3A2026-01-01..2026-12-31&label=PRs+opened&style=flat-square&color=65569f)](https://github.com/search?q=author%3Athuygom+is%3Apr+is%3Apublic+created%3A2026-01-01..2026-12-31&type=pullrequests)
+[Contribution calendar ↗](https://github.com/thuygom?tab=overview&from=2026-01-01&to=2026-12-31)
+
+<details>
+<summary><b>🔎 Engineering notes</b> · TieMing, DuCK, Paper Studio, Overlay and Applied Opt</summary>
+
+### TieMing · Speech and documents at work
+
+On **TieMing**, I work on three ways to get information into and out of a customer record. Business-card OCR turns a photo into contact details. Speech recognition and speaker diarization turn a Korean meeting recording into a transcript that shows who said what. Natural-language queries let someone ask about a customer before the next call. [Try the demo](https://portfolio-tieming.jhkim3ispark.work) · [Development notes and product screens (Korean)](https://github.com/thuygom/thuygom/blob/main/TieMing.md)
 
 ### DuCK · Selective review of clinical predictions
 
@@ -39,11 +52,17 @@ A document can be accessible when a search runs and restricted by the time the a
 
 Would moving two calls into parallel actually help the person waiting for the result? Applied Opt compares baseline and candidate runs, then checks output assertions and per-case latency. Its local demo uses synthetic delays so you can inspect the traces and quality checks without paying for model calls. [Run the demo](https://github.com/thuygom/applied-opt#start-locally)
 
-## 🤗 A model you can inspect
+</details>
+
+<details>
+<summary><b>🤗 Model lab</b> · Distilling a verdict head on Qwen3-8B</summary>
 
 For one distillation experiment, I kept a Qwen3-8B encoder frozen and trained a small projection head on the choice probabilities produced by Jev. The published weights are the head itself. I trained it on 1,889 verdict questions. On held-out cases, it picked the teacher's top choice 76.05% of the time. The companion dataset contains 56 cases derived from the public MIMIC-IV Demo, with each case assigned entirely to one split. It includes the teacher's choice distributions so you can inspect what the head learned from. [Verdict head](https://huggingface.co/bandlagom/clm8b-treet-kd-verdict-demo) · [Choice dataset](https://huggingface.co/datasets/bandlagom/treet-kd-choice-demo)
 
-## ⌨️ Try Solo-API locally
+</details>
+
+<details>
+<summary><b>⌨️ Run Solo-API locally</b> · A SQLite tool call in four commands</summary>
 
 Solo-API exposes a business operation through a registered SQL statement. With Python 3.11+, you can inspect the tool catalog and read a demo account's task list from a local SQLite database in a fresh checkout.
 
@@ -55,17 +74,5 @@ python3 -m solo.demo call task_list '{}' --account acct-a
 ```
 
 On a fresh database, the task list is empty. To see how the account and statement are chosen, start with the [reference implementation](https://github.com/thuygom/Solo-API/blob/main/reference/solo/demo.py).
-
-<details>
-<summary>📊 GitHub activity</summary>
-
-<a href="https://github.com/thuygom?tab=repositories">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=thuygom&amp;hide_rank=true&amp;hide_title=true&amp;hide=stars%2Cissues%2Ccontribs&amp;show_icons=true&amp;line_height=24&amp;card_width=310&amp;theme=github_dark&amp;hide_border=true">
-    <img src="https://github-readme-stats.vercel.app/api?username=thuygom&amp;hide_rank=true&amp;hide_title=true&amp;hide=stars%2Cissues%2Ccontribs&amp;show_icons=true&amp;line_height=24&amp;card_width=310&amp;hide_border=true" alt="GitHub commits over the past year and total pull requests by thuygom" width="310">
-  </picture>
-</a>
-
-[Browse all my repositories](https://github.com/thuygom?tab=repositories)
 
 </details>
