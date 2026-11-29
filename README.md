@@ -25,9 +25,15 @@ I'm Jeonghun Kim. I build speech and document tools at ISPark and publish model 
 
 ## 📊 2026 on GitHub
 
-[![Public commits indexed by GitHub in 2026](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%253Athuygom%2Bis%253Apublic%2Bauthor-date%253A2026-01-01..2026-12-31%26per_page%3D1&query=%24.total_count&label=Public+commits&style=flat-square&color=197b72)](https://github.com/search?q=author%3Athuygom+is%3Apublic+author-date%3A2026-01-01..2026-12-31&type=commits)
-[![Public pull requests opened in 2026](https://img.shields.io/github/issues-search?query=author%3Athuygom+is%3Apr+is%3Apublic+created%3A2026-01-01..2026-12-31&label=PRs+opened&style=flat-square&color=65569f)](https://github.com/search?q=author%3Athuygom+is%3Apr+is%3Apublic+created%3A2026-01-01..2026-12-31&type=pullrequests)
-[Contribution calendar ↗](https://github.com/thuygom?tab=overview&from=2026-01-01&to=2026-12-31)
+<a href="https://github.com/thuygom?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=thuygom&amp;commits_year=2026&amp;hide_rank=true&amp;hide_title=true&amp;hide=stars%2Cprs%2Cissues%2Ccontribs&amp;show_icons=true&amp;line_height=24&amp;card_width=190&amp;hide_border=true&amp;theme=github_dark">
+    <img src="https://github-readme-stats.vercel.app/api?username=thuygom&amp;commits_year=2026&amp;hide_rank=true&amp;hide_title=true&amp;hide=stars%2Cprs%2Cissues%2Ccontribs&amp;show_icons=true&amp;line_height=24&amp;card_width=190&amp;hide_border=true&amp;theme=default" alt="GitHub commit contributions in 2026" width="304" align="middle">
+  </picture>
+</a>
+<a href="https://github.com/search?q=author%3Athuygom+is%3Apr+is%3Apublic+created%3A2026-01-01..2026-12-31&amp;type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Athuygom+is%3Apr+is%3Apublic+created%3A2026-01-01..2026-12-31&amp;label=PRs+opened&amp;style=flat-square&amp;color=65569f" alt="Public pull requests opened in 2026" align="middle"></a>
+
+[Open the 2026 contribution calendar ↗](https://github.com/thuygom?tab=overview&from=2026-01-01&to=2026-12-31)
 
 <details>
 <summary><b>🔎 Engineering notes</b> · TieMing, DuCK, Paper Studio, Overlay and Applied Opt</summary>
