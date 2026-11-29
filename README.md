@@ -1,15 +1,13 @@
-# Hi, I'm thuygom 👋
-
-I'm Jeonghun Kim. I build speech and document tools at ISPark and publish model experiments as **bandlagom**.
-
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/thuygom/thuygom/main/assets/profile/workbench-still.svg">
-  <img src="assets/profile/workbench.svg" alt="My workbench at TieMing. Korean speech to speaker turns, business cards to contacts, and natural-language questions to SQL." width="800">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/thuygom/thuygom/main/assets/profile/cover.svg#still">
+  <img src="assets/profile/cover.svg" alt="thuygom, Jeonghun Kim. An amber-lit silver bear beside a typing line: speech to text, cards to contacts, questions to SQL." width="100%">
 </picture>
 
-[![Hugging Face · bandlagom](https://img.shields.io/badge/Hugging_Face-bandlagom-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/bandlagom)
-[![LinkedIn · Jeonghun Kim](https://img.shields.io/badge/LinkedIn-Jeonghun_Kim-0A66C2?style=flat-square)](https://www.linkedin.com/in/jeonghun-kim-a68676395/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Jeonghun_Kim-36404A?style=flat-square)](https://portfolio.jhkim3ispark.work)
+# Hi, I'm Jeonghun 👋
+
+I build speech and document tools at ISPark and publish model experiments as **bandlagom**.
+
+[Hugging Face](https://huggingface.co/bandlagom) · [LinkedIn](https://www.linkedin.com/in/jeonghun-kim-a68676395/) · [Portfolio](https://portfolio.jhkim3ispark.work)
 
 ## 🚀 On my workbench
 
@@ -18,22 +16,9 @@ I'm Jeonghun Kim. I build speech and document tools at ISPark and publish model 
 - **Paper Studio MCP** lets a writer and an agent edit the same LaTeX paper with revision checks. [Compile a paper](https://github.com/thuygom/paper-studio-mcp#start-with-docker)
 - **CLM-8B verdict head** distills a teacher model's choice probabilities into a small head on a frozen encoder. [Weights](https://huggingface.co/bandlagom/clm8b-treet-kd-verdict-demo) · [Dataset](https://huggingface.co/datasets/bandlagom/treet-kd-choice-demo)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Cfastapi%2Cpostgres%2Cdocker%2Clinux&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=py%2Cpytorch%2Cfastapi%2Cpostgres%2Cdocker%2Clinux&amp;theme=light" alt="Python, PyTorch, FastAPI, PostgreSQL, Docker, Linux" width="300">
-</picture>
+`Python` · `PyTorch` · `FastAPI` · `PostgreSQL` · `Docker` · `Linux`
 
-## 📊 2026 on GitHub
-
-<a href="https://github.com/thuygom?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=thuygom&amp;commits_year=2026&amp;hide_rank=true&amp;hide_title=true&amp;hide=stars%2Cprs%2Cissues%2Ccontribs&amp;show_icons=true&amp;line_height=24&amp;card_width=190&amp;hide_border=true&amp;theme=github_dark">
-    <img src="https://github-readme-stats.vercel.app/api?username=thuygom&amp;commits_year=2026&amp;hide_rank=true&amp;hide_title=true&amp;hide=stars%2Cprs%2Cissues%2Ccontribs&amp;show_icons=true&amp;line_height=24&amp;card_width=190&amp;hide_border=true&amp;theme=default" alt="GitHub commit contributions in 2026" width="304" align="middle">
-  </picture>
-</a>
-<a href="https://github.com/search?q=author%3Athuygom+is%3Apr+is%3Apublic+created%3A2026-01-01..2026-12-31&amp;type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Athuygom+is%3Apr+is%3Apublic+created%3A2026-01-01..2026-12-31&amp;label=PRs+opened&amp;style=flat-square&amp;color=65569f" alt="Public pull requests opened in 2026" align="middle"></a>
-
-[Open the 2026 contribution calendar ↗](https://github.com/thuygom?tab=overview&from=2026-01-01&to=2026-12-31)
+**GitHub contributions** · [Past 12 months](https://github.com/thuygom?tab=overview#js-contribution-activity-description) · [2026 calendar year](https://github.com/thuygom?tab=overview&from=2026-01-01&to=2026-12-31#js-contribution-activity-description)
 
 <details>
 <summary><b>🔎 Engineering notes</b> · TieMing, DuCK, Paper Studio, Overlay and Applied Opt</summary>
